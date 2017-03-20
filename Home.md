@@ -13,6 +13,8 @@
 
 Регионы на выбор: небольшой остров, государство в полупустыне, небольшая приморская республика
 
+[курс по js](https://www.khanacademy.org/computing/computer-programming/programming-games-visualizations/programming-transformations/p/challenge-optical-illusion)
+
 ### расчет времени (время, событие, деньги, точка фана)
 5м - сделка на ресурсы (+100% кредита)
 
